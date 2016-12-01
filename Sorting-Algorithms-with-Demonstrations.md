@@ -1,0 +1,1 @@
+This repository lists most of the sorting algorithms along with a visual representation of the working of the algorithm for better understanding.
